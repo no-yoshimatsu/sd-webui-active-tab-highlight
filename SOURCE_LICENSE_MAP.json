@@ -1,0 +1,11 @@
+[
+  {
+    "path": "javascript/active_tab_highlight.js",
+    "sha256": "c9f751637070087aa300aba79098eef1c96f00cc527ade6c050c4962ce27098a",
+    "bytes": 21491,
+    "license": "AGPL-3.0-only",
+    "provenance": "project runtime / host-interface integration",
+    "byte_identical_to_tested_input": true,
+    "input_sha256": "c9f751637070087aa300aba79098eef1c96f00cc527ade6c050c4962ce27098a"
+  }
+]
