@@ -1,0 +1,105 @@
+# Active Tab Highlight
+
+**配布版 · Release**　`v0.1.0`
+
+Stable Diffusion WebUI用の無料のタブ表示拡張です。
+`txt2img` や `img2img` など、選択中のメインタブと対応するサブタブを白く強調します。
+
+A free tab display extension for Stable Diffusion WebUI. It highlights the active main tab, such as
+`txt2img` or `img2img`, and supported active subtabs in white.
+
+************************************************
+
+## 動作確認環境 · Tested environments
+
+以下は2026年11月21日のWindows実機試験で使ったWebUIの構成です。
+確認した操作と前提条件はツールごとに異なります。
+
+The following WebUI configurations were used in the Windows tests on November 21, 2026.
+Tested workflows and requirements vary by tool.
+
+- **AUTOMATIC1111（A1111）**　`v1.10.1` ／ Gradio `3.41.2`  
+  Git commit: `82a973c04367123ae98bd9abdf80d9eda9b910e2`
+- **Stable Diffusion WebUI Forge**　`f2.0.1v1.10.1-previous-669-gdfdcbab6` ／ Gradio `4.40.0`  
+  Git commit: `dfdcbab685e57677014f05a3309b48cc87383167`
+- **Forge Neo**　`neo 2.28` ／ Python `3.13.15` ／ Gradio `4.40.0`  
+  Git commit: `be88133c7d55234951d06e4636d72efe8d1c25c3`
+- **EasyForgeNeo**　`neo 2.28` ／ Python `3.13.12` ／ Gradio `4.40.0`  
+  Git commit: `fd64ddb9effa6b88fcb5123bcfba31926c61e3ff`
+
+WebUI本体のコミット番号は、2026年12月10日に、11月21日の実機試験記録と各環境のGit履歴を照合して確認しました。
+記載した確認環境以外での動作は保証していません。WebUIや依存拡張を更新した後も同様です。
+
+The WebUI commits used in the November 21 tests were verified on December 10, 2026, against the test record and the local Git histories.
+Operation outside the recorded test configurations is not guaranteed, including after WebUI or dependency updates.
+
+この配布版に収録したタブ表示処理は、4環境の標準ライトテーマで `txt2img` と `img2img` の切り替えを確認しました。
+確認したサブタブは環境ごとに異なります。
+
+The code included in v0.1.0 was tested with standard Gradio tabs on all four Windows WebUIs listed above.
+Checks covered switching between `txt2img` and `img2img` in the standard light theme.
+The subtabs tested vary by host.
+
+************************************************
+
+## 入手・導入 · Download and install
+
+1. このリポジトリの **Releases** から `sd-webui-active-tab-highlight-v0.1.0.zip` を入手し、展開します。  
+   Download `sd-webui-active-tab-highlight-v0.1.0.zip` from this repository’s **Releases** and extract it.
+2. WebUIを完全に終了し、旧版があれば `extensions` の外に退避します。  
+   Fully stop the WebUI and move any older copy of this extension outside `extensions`.
+3. 展開した `sd-webui-active-tab-highlight` フォルダーを `extensions` の直下に1つだけ置きます。中に `javascript` が直接入っているフォルダーです。  
+   Place one copy of `sd-webui-active-tab-highlight` directly under `extensions`. Use the folder containing `javascript` directly.
+4. WebUIを起動してブラウザーで `Ctrl+F5` を押し、メインタブとサブタブを切り替えて、選択中のタブが白くなることを確認します。  
+   Start the WebUI, press `Ctrl+F5` in the browser, and switch between main and nested tabs to verify that the selected tab turns white.
+
+************************************************
+
+## 更新・取り外し · Update and remove
+
+ZIP版の更新も同じ手順で行います。
+取り外すときはWebUIを終了し、拡張フォルダーを `extensions` の外に移して再起動し、ブラウザーを再読み込みします。
+前の版へ戻す場合は、起動前に退避した版を1つ戻してください。
+
+For a ZIP update, follow the same steps with the new ZIP. To uninstall, stop the WebUI, move the
+extension folder outside `extensions`, then restart and reload the browser. To roll back, restore
+one backed-up copy before restarting.
+
+************************************************
+
+## ライセンス · License
+
+AGPL-3.0-only. [LICENSE](LICENSE) · [THIRD_PARTY_NOTICES](THIRD_PARTY_NOTICES.md)
+
+************************************************
+
+## サポート案内 · Support
+
+サポートは、このREADMEとリリースノートでの案内です。
+動作確認の範囲と導入手順は上の各項目をご覧ください。
+導入後に表示が崩れた場合は、「更新・取り外し」の手順で拡張を外すか、退避した前の版に戻してください。
+
+Support is provided through this README and the release notes. See the sections above for tested
+configurations and installation steps. If you encounter display issues after installation, follow
+“Update and remove” to remove the extension or restore a backed-up version.
+
+************************************************
+
+## 関連作品 · Related project
+
+**Extra Networks Drawer**は、LoRAやチェックポイントの一覧を画面右側の開閉式パネルに配置するWebUI拡張です。
+紹介ページは公開準備中です。
+
+**Extra Networks Drawer** puts the LoRA and checkpoint browser in a collapsible right-hand panel.
+The project page is being prepared.
+
+************************************************
+
+## 開発を支援する · Support development
+
+**Active Tab Highlight** は単体で無料配布しています。
+役に立ったら、Ko-fiでこのツールの開発を応援していただけるとうれしいです。
+支援は任意です。
+
+**Active Tab Highlight** is available as a free standalone download. If you find it useful, you’re
+welcome to support its development on Ko-fi. Contributions are optional.
