@@ -1,0 +1,10 @@
+Package-level copyright and license notice
+
+Project contributions: Copyright (C) 2026 no-yoshimatsu / ゆきつぶて.
+Applicable software/source-guide license: AGPL-3.0-only.
+Release UI revision dated 2026-10-10: developer diagnostic UI is removed.
+Base source and release changes are identified in PACKAGE_INFO.json.
+Third-party source copyright and license notices remain applicable and are listed
+in THIRD_PARTY_NOTICES.md. No ownership of upstream projects is claimed.
+This software is supplied without warranty to the extent permitted by applicable
+law; mandatory consumer rights and the seller's express sales obligations remain.
