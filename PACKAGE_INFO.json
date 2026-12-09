@@ -1,0 +1,39 @@
+{
+  "title": "Active Tab Highlight",
+  "key": "highlight",
+  "runtime_build": "0.1.0-test17-generic-standard-nested-tabs",
+  "packaging_revision": "release-v0.1.0",
+  "input_zip": "forge-neo-active-tab-highlight-v0.1.0-test17-generic-standard-nested-tabs.zip",
+  "input_zip_sha256": "2103276e4de57eab3aa8060e84dcffdb39e4fe31c7ba01e9777c038c73e77873",
+  "license": "AGPL-3.0-only",
+  "source_files": [
+    {
+      "path": "javascript/active_tab_highlight.js",
+      "sha256": "c9f751637070087aa300aba79098eef1c96f00cc527ade6c050c4962ce27098a",
+      "bytes": 21491,
+      "license": "AGPL-3.0-only",
+      "provenance": "project runtime / host-interface integration",
+      "byte_identical_to_tested_input": true,
+      "input_sha256": "c9f751637070087aa300aba79098eef1c96f00cc527ade6c050c4962ce27098a"
+    }
+  ],
+  "acceptance_basis": "Windows installation of the v0.1.0 ZIP and its stable folder was verified on 2026-12-10 in AUTOMATIC1111, Stable Diffusion WebUI Forge, Forge Neo, and EasyForgeNeo. The main-tab highlight followed selection in both directions between txt2img and img2img. Earlier scoped tests cover the retained TEST17 runtime, which is byte-identical to Package RC1.",
+  "support_scope": "Windowsの確認環境と本体コミットはREADME.mdに記載。WebUIや依存拡張の更新後を含む未確認構成の動作は保証しない。",
+  "runtime_changes": 0,
+  "required_data_preserved": [],
+  "historical_metadata_note": "runtime_build, input_zip and source_package preserve the test and packaging history. release_version identifies the distributed package.",
+  "build_instructions": "No build. Install the extension folder under extensions as described in README.md.",
+  "release_ui_revision": "release-ui1",
+  "release_ui_changes": [],
+  "release_version": "0.1.0",
+  "extension_folder": "sd-webui-active-tab-highlight",
+  "source_package": {
+    "file_name": "forge-neo-active-tab-highlight-v0.1.0-test17-generic-standard-nested-tabs-package-rc1.zip",
+    "sha256": "c6cf9babaa7c7c29a241abdd5dff57b27dc5f2193147e37f9b0d0774db38fee0",
+    "packaging_revision": "2026-10-10-RC1-release-ui1"
+  },
+  "packaging_changes": [
+    "Stable installation folder",
+    "Release name and version in the documentation"
+  ]
+}
