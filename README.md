@@ -85,21 +85,27 @@ configurations and installation steps. If you encounter display issues after ins
 
 ************************************************
 
-## 関連作品 · Related project
+## 関連作品 · Related projects
 
 **Extra Networks Drawer**は、LoRAやチェックポイントの一覧を画面右側の開閉式パネルに配置するWebUI拡張です。
-紹介ページは公開準備中です。
+[Drawer本体をBOOTHで見る（480円）](https://forge-app.booth.pm/items/9343795)
+
+**Drawer Favorites（追加オプション）**はDrawer本体が必要です。販売未定・予定価格240円で、購入希望が十分に集まった場合のみ販売します。メールアドレスだけで登録でき、支払いや購入義務はありません。発売が決まった場合は、BOOTHの購入リンクをメールで1回お送りします。
+[購入希望を登録する](https://forms.gle/U6xtZTL2ZF6M3tpQ9)
 
 **Extra Networks Drawer** puts the LoRA and checkpoint browser in a collapsible right-hand panel.
-The project page is being prepared.
+[See Extra Networks Drawer on BOOTH (¥480)](https://booth.pm/en/items/9343795)
+
+**Drawer Favorites (add-on)** requires Extra Networks Drawer. The release is undecided and the planned price is ¥240. We’ll release it only if enough people register. All you need is an email address, with no payment or obligation to buy. If we decide to launch, we’ll email you the BOOTH purchase link once.
+[Register your interest](https://forms.gle/U6xtZTL2ZF6M3tpQ9)
 
 ************************************************
 
 ## 開発を支援する · Support development
 
 **Active Tab Highlight** は単体で無料配布しています。
-役に立ったら、Ko-fiでこのツールの開発を応援していただけるとうれしいです。
+役に立ったら、[Ko-fi](https://ko-fi.com/noyoshimatsu)でこのツールの開発を応援していただけるとうれしいです。
 支援は任意です。
 
 **Active Tab Highlight** is available as a free standalone download. If you find it useful, you’re
-welcome to support its development on Ko-fi. Contributions are optional.
+welcome to support its development on [Ko-fi](https://ko-fi.com/noyoshimatsu). Contributions are optional.
