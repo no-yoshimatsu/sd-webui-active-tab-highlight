@@ -14,6 +14,19 @@ The white highlight follows the selection in the main tab bar and in supported s
 
 ************************************************
 
+## 実演動画 · Video demos
+
+選択中のメインタブと対応するサブタブを白く強調する動作を、実際のWebUI画面で紹介します。
+
+The demo shows how the selected main tab and supported subtabs are highlighted in the WebUI.
+
+| 日本語版 | English |
+| --- | --- |
+| [![日本語の実演動画](https://i.ytimg.com/vi/hLgrO06vNrk/hqdefault.jpg)](https://youtu.be/hLgrO06vNrk) | [![English demo video](https://i.ytimg.com/vi/ZHk4CCqrAnk/hqdefault.jpg)](https://youtu.be/ZHk4CCqrAnk) |
+| [YouTubeで実演を見る](https://youtu.be/hLgrO06vNrk) | [Watch the demo on YouTube](https://youtu.be/ZHk4CCqrAnk) |
+
+************************************************
+
 ## 動作確認環境 · Tested environments
 
 以下は2026年11月21日のWindows実機試験で使ったWebUIの構成です。
