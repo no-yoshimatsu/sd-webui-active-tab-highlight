@@ -2,11 +2,11 @@
 
 **配布版 · Release**　`v0.1.0`
 
-Stable Diffusion WebUI用の無料のタブ表示拡張です。
-`txt2img` や `img2img` など、選択中のメインタブと対応するサブタブを白く強調します。
+Stable Diffusion WebUI向けの無料拡張です。
+各メインタブと対応するサブタブで、選択に合わせて白い強調表示が切り替わります。
 
-A free tab display extension for Stable Diffusion WebUI. It highlights the active main tab, such as
-`txt2img` or `img2img`, and supported active subtabs in white.
+A free extension for Stable Diffusion WebUI.
+The white highlight follows the selection in the main tab bar and in supported subtabs.
 
 ************************************************
 
@@ -33,12 +33,12 @@ WebUI本体のコミット番号は、2026年12月10日に、11月21日の実機
 The WebUI commits used in the November 21 tests were verified on December 10, 2026, against the test record and the local Git histories.
 Operation outside the recorded test configurations is not guaranteed, including after WebUI or dependency updates.
 
-この配布版に収録したタブ表示処理は、4環境の標準ライトテーマで `txt2img` と `img2img` の切り替えを確認しました。
+4環境に共通する実機試験では、標準ライトテーマで `txt2img` と `img2img` を切り替え、白い強調表示が選択に追従することを確認しました。
 確認したサブタブは環境ごとに異なります。
 
-The code included in v0.1.0 was tested with standard Gradio tabs on all four Windows WebUIs listed above.
-Checks covered switching between `txt2img` and `img2img` in the standard light theme.
-The subtabs tested vary by host.
+In a test shared across all four Windows WebUIs, we switched between `txt2img` and `img2img`
+in the standard light theme and verified that the white highlight followed the selection.
+The subtabs tested vary by WebUI.
 
 ************************************************
 
