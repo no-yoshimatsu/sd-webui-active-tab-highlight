@@ -2,6 +2,10 @@
 
 **配布版 · Release**　`v0.1.0`
 
+> 表示が不自然なときは、ブラウザーの翻訳メニューで「原文を表示」または元の言語を選んでください。
+>
+> If the text looks wrong, choose “Show original” or select the original language in your browser’s translation menu.
+
 Stable Diffusion WebUI向けの無料拡張です。
 各メインタブと対応するサブタブで、選択に合わせて白い強調表示が切り替わります。
 
