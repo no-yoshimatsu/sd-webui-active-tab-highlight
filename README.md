@@ -22,8 +22,8 @@ The demo shows how the selected main tab and supported subtabs are highlighted i
 
 | 日本語版 | English |
 | --- | --- |
-| [![日本語の実演動画](https://i.ytimg.com/vi/hLgrO06vNrk/hqdefault.jpg)](https://youtu.be/hLgrO06vNrk) | [![English demo video](https://i.ytimg.com/vi/ZHk4CCqrAnk/hqdefault.jpg)](https://youtu.be/ZHk4CCqrAnk) |
-| [YouTubeで実演を見る](https://youtu.be/hLgrO06vNrk) | [Watch the demo on YouTube](https://youtu.be/ZHk4CCqrAnk) |
+| [![日本語の実演動画](https://i.ytimg.com/vi/hLgrO06vNrk/hqdefault.jpg)](https://youtu.be/hLgrO06vNrk) | [![English demo video](https://i.ytimg.com/vi/JTNDuK_zIUk/hqdefault.jpg)](https://youtu.be/JTNDuK_zIUk) |
+| [YouTubeで実演を見る](https://youtu.be/hLgrO06vNrk) | [Watch the demo on YouTube](https://youtu.be/JTNDuK_zIUk) |
 
 ************************************************
 
