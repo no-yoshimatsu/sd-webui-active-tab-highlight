@@ -105,10 +105,10 @@ configurations and installation steps. If you encounter display issues after ins
 ## 関連作品 · Related projects
 
 **Extra Networks Drawer**は、LoRAやチェックポイントの一覧を画面右側の開閉式パネルに配置するWebUI拡張です。
-[Drawer本体をBOOTHで見る（480円）](https://forge-app.booth.pm/items/9343795)
+[Drawer本体をBOOTHで見る（480円）](https://forge-app.booth.pm/items/9343795?utm_source=github&utm_medium=referral&utm_campaign=extra_networks_drawer)
 
 **Extra Networks Drawer** puts the LoRA and checkpoint browser in a collapsible right-hand panel.
-[See Extra Networks Drawer on BOOTH (¥480)](https://booth.pm/en/items/9343795)
+[See Extra Networks Drawer on BOOTH (¥480)](https://booth.pm/en/items/9343795?utm_source=github&utm_medium=referral&utm_campaign=extra_networks_drawer)
 
 ************************************************
 
