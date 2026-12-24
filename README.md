@@ -59,6 +59,12 @@ The subtabs tested vary by WebUI.
 
 ************************************************
 
+### Forge Neo 2.34での追加確認 · Additional Forge Neo 2.34 testing
+
+Windowsの公式Forge Neo 2.34とEasyForgeNeo（Forge Neo 2.34）で、配布版 `v0.1.0` の動作を確認しました。
+
+The existing `v0.1.0` release was tested on Windows with official Forge Neo 2.34 and EasyForgeNeo running Forge Neo 2.34.
+
 ## 入手・導入 · Download and install
 
 1. このリポジトリの **Releases** から `sd-webui-active-tab-highlight-v0.1.0.zip` を入手し、展開します。  
