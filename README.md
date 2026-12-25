@@ -65,6 +65,12 @@ Windowsの公式Forge Neo 2.34とEasyForgeNeo（Forge Neo 2.34）で、配布版
 
 The existing `v0.1.0` release was tested on Windows with official Forge Neo 2.34 and EasyForgeNeo running Forge Neo 2.34.
 
+#### Forge Neo 2.34の標準表示と本拡張の範囲 · Built-in styling and extension scope
+
+Forge Neo 2.34では、標準のメインタブとSettingsの選択タブも色や太字で見分けられます。本拡張は、白い強調表示を選びたい場合や、Extra Networksなど対応するサブタブにも同じ強調を使いたい場合に追加できます。
+
+Forge Neo 2.34 already distinguishes the selected main tab and the selected Settings tab through its own styling. This extension is optional if you prefer its white highlight and want it on supported subtabs such as Extra Networks.
+
 ## 入手・導入 · Download and install
 
 1. このリポジトリの **Releases** から `sd-webui-active-tab-highlight-v0.1.0.zip` を入手し、展開します。  
