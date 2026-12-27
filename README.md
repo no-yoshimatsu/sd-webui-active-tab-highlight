@@ -67,6 +67,12 @@ Windowsの公式Forge Neo 2.34とEasyForgeNeo（Forge Neo 2.34）で、配布版
 
 The existing `v0.1.0` release was tested on Windows with official Forge Neo 2.34 and EasyForgeNeo running Forge Neo 2.34.
 
+#### EasyForgeNeoでの追加実機確認（2026-12-28） · Additional EasyForgeNeo testing (2026-12-28)
+
+Windows 11のEasyForgeNeo（Forge Neo 2.34）、Python `3.13.18`、PyTorch `2.16.0+cu134`、NVIDIA GeForce RTX 3070（VRAM 8 GB）で確認しました。配布版 `v0.1.0` で `txt2img` と `img2img` を切り替え、選択したメインタブに白い強調が移ることを確認しました。
+
+Tested on Windows 11 with EasyForgeNeo (Forge Neo 2.34), Python `3.13.18`, PyTorch `2.16.0+cu134`, and an NVIDIA GeForce RTX 3070 (8 GB VRAM). With release `v0.1.0`, we switched between `txt2img` and `img2img` and verified that the white highlight followed the selected main tab.
+
 #### Forge Neo 2.34の標準表示と本拡張の範囲 · Built-in styling and extension scope
 
 Forge Neo 2.34では、標準のメインタブとSettingsの選択タブも色や太字で見分けられます。本拡張は、白い強調表示を選びたい場合や、Extra Networksなど対応するサブタブにも同じ強調を使いたい場合に追加できます。
