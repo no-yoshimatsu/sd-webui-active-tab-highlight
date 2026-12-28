@@ -25,7 +25,7 @@ The demo shows how the selected main tab and supported subtabs are highlighted i
 | [![日本語の実演動画](https://github.com/user-attachments/assets/b6e1dbe8-1e17-450f-b847-ef2267c1de67)](https://youtu.be/hLgrO06vNrk) | [![English demo video](https://github.com/user-attachments/assets/aea521f6-bb59-45ca-a786-f74b72ee19c0)](https://youtu.be/JTNDuK_zIUk) |
 | [YouTubeで実演を見る](https://youtu.be/hLgrO06vNrk) | [Watch the demo on YouTube](https://youtu.be/JTNDuK_zIUk) |
 
-[公式サイトで拡張のオン・オフを見比べる（日本語）](https://pilandok-vdwhm5.my.canva.site/forge-applications-active-tab-10/active-tab-highlight-#PBpT3W1LN9qxCSNk) · [See the on/off comparison on the official site (English)](https://pilandok-vdwhm5.my.canva.site/forge-applications-active-tab-10/active-tab-highlight-english#PBMChjy5p2HtbCLb)
+[公式サイトで拡張のオン・オフを見比べる（日本語）](https://pilandok-vdwhm5.my.canva.site/forge-applications-active-tab-10/active-tab-highlight-) · [See the on/off comparison on the official site (English)](https://pilandok-vdwhm5.my.canva.site/forge-applications-active-tab-10/active-tab-highlight-english)
 
 ************************************************
 
