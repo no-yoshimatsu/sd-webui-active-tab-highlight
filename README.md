@@ -130,6 +130,10 @@ configurations and installation steps. If you encounter display issues after ins
 **Extra Networks Drawer** puts the LoRA and checkpoint browser in a collapsible right-hand panel.
 [See Extra Networks Drawer on BOOTH (¥480)](https://booth.pm/en/items/9343795?utm_source=github&utm_medium=referral&utm_campaign=extra_networks_drawer)
 
+**Drawer Favorites**はDrawer本体の追加オプションです。[公式ガイドと動作確認（日本語）](https://pilandok-vdwhm5.my.canva.site/forge-applications-active-tab-10/favorites-)
+
+**Drawer Favorites** is an add-on for Extra Networks Drawer. [Official guide and compatibility (English)](https://pilandok-vdwhm5.my.canva.site/forge-applications-active-tab-10/favorites-english)
+
 ************************************************
 
 ## 開発を支援する · Support development
